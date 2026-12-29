@@ -1,1 +1,34 @@
-{}
+{
+ "movie/93764": {
+  "actors": [
+   "Colleen Camp",
+   "Rosanne Katon",
+   "Sylvia Anderson",
+   "Christie Mayuga",
+   "Ken Washington",
+   "Jun Aristorenas",
+   "Butz Aquino",
+   "Leo Martinez",
+   "Ken Metcalfe",
+   "Dick Piper"
+  ],
+  "cinematographers": [
+   "Ricardo Remias"
+  ],
+  "countries": [
+   [
+    "PH",
+    "Philippines"
+   ]
+  ],
+  "directors": [
+   "Cirio H. Santiago"
+  ],
+  "poster": "/sPqNHV8kOXZ0QGhxDuQt7duAtre.jpg",
+  "runtime": 76,
+  "stunts": [],
+  "title": "Ebony, Ivory & Jade",
+  "votes": 5,
+  "year": "1976"
+ }
+}
