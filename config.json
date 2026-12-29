@@ -1,0 +1,13 @@
+{
+  "title": "Action52X27",
+  "tag": "actionx527",
+  "watchalong_tag": "watchalong",
+  "start": "2027-01-01",
+  "end": "2027-12-31",
+  "timezone": "America/New_York",
+  "post_url": "",
+  "discord_url": "",
+  "actors_per_film": 10,
+  "min_films_for_critics": 5,
+  "min_films_for_deep_cuts": 5
+}

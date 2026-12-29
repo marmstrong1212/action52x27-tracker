@@ -1,0 +1,588 @@
+{
+ "boards": [
+  {
+   "id": "main",
+   "name": "Main challenge",
+   "from": 1,
+   "to": 52,
+   "stamp": "Challenge complete"
+  },
+  {
+   "id": "spell",
+   "name": "Spell It Out",
+   "from": 53,
+   "to": 59,
+   "stamp": "Mission complete",
+   "letters": "EXPLODE"
+  },
+  {
+   "id": "memoriam",
+   "name": "In Memoriam",
+   "from": 60,
+   "to": 75,
+   "stamp": "Tribute complete"
+  }
+ ],
+ "prompts": [
+  {
+   "n": 1,
+   "label": "Trust fall: chosen by its poster alone",
+   "kind": "",
+   "match": []
+  },
+  {
+   "n": 2,
+   "label": "Releasing in 2027",
+   "kind": "decade",
+   "match": [
+    "2020s"
+   ]
+  },
+  {
+   "n": 3,
+   "label": "Starring Rutger Hauer",
+   "kind": "actor",
+   "match": [
+    "Rutger Hauer"
+   ]
+  },
+  {
+   "n": 4,
+   "label": "From the list That's Fucked Up!",
+   "kind": "",
+   "match": []
+  },
+  {
+   "n": 5,
+   "label": "Directed by Sam Firstenberg",
+   "kind": "director",
+   "match": [
+    "Sam Firstenberg"
+   ]
+  },
+  {
+   "n": 6,
+   "label": "From South Korea",
+   "kind": "country",
+   "match": [
+    "KR"
+   ]
+  },
+  {
+   "n": 7,
+   "label": "From the list Brain-Melt Cinema",
+   "kind": "",
+   "match": []
+  },
+  {
+   "n": 8,
+   "label": "From the list Pride: A Chronological History",
+   "kind": "",
+   "match": []
+  },
+  {
+   "n": 9,
+   "label": "Released in 2017",
+   "kind": "decade",
+   "match": [
+    "2010s"
+   ]
+  },
+  {
+   "n": 10,
+   "label": "Directed by Enzo G. Castellari",
+   "kind": "director",
+   "match": [
+    "Enzo G. Castellari"
+   ]
+  },
+  {
+   "n": 11,
+   "label": "Shot by Peter Pau",
+   "kind": "cinematographer",
+   "match": [
+    "Peter Pau",
+    "Peter Pau Tak-Hai"
+   ]
+  },
+  {
+   "n": 12,
+   "label": "Starring Tia Carrere",
+   "kind": "actor",
+   "match": [
+    "Tia Carrere"
+   ]
+  },
+  {
+   "n": 13,
+   "label": "From Thailand",
+   "kind": "country",
+   "match": [
+    "TH"
+   ]
+  },
+  {
+   "n": 14,
+   "label": "From the list The Anti-Letterboxd 250",
+   "kind": "",
+   "match": []
+  },
+  {
+   "n": 15,
+   "label": "Starring DMX",
+   "kind": "actor",
+   "match": [
+    "DMX"
+   ]
+  },
+  {
+   "n": 16,
+   "label": "Released in 2007",
+   "kind": "decade",
+   "match": [
+    "2000s"
+   ]
+  },
+  {
+   "n": 17,
+   "label": "Directed by Tony Ching Siu-tung",
+   "kind": "director",
+   "match": [
+    "Tony Ching Siu-tung",
+    "Ching Siu-tung"
+   ]
+  },
+  {
+   "n": 18,
+   "label": "From the list All Oscar Nominated Movies of All Time",
+   "kind": "",
+   "match": []
+  },
+  {
+   "n": 19,
+   "label": "80th birthday: Arnold Schwarzenegger",
+   "kind": "actor",
+   "match": [
+    "Arnold Schwarzenegger"
+   ]
+  },
+  {
+   "n": 20,
+   "label": "Released by Arrow Video",
+   "kind": "",
+   "match": []
+  },
+  {
+   "n": 21,
+   "label": "Shot by Thierry Arbogast",
+   "kind": "cinematographer",
+   "match": [
+    "Thierry Arbogast"
+   ]
+  },
+  {
+   "n": 22,
+   "label": "Starring Gary Busey",
+   "kind": "actor",
+   "match": [
+    "Gary Busey"
+   ]
+  },
+  {
+   "n": 23,
+   "label": "Released in 1997",
+   "kind": "decade",
+   "match": [
+    "1990s"
+   ]
+  },
+  {
+   "n": 24,
+   "label": "Directed by Antoine Fuqua",
+   "kind": "director",
+   "match": [
+    "Antoine Fuqua"
+   ]
+  },
+  {
+   "n": 25,
+   "label": "From the Philippines",
+   "kind": "country",
+   "match": [
+    "PH"
+   ]
+  },
+  {
+   "n": 26,
+   "label": "From the list \"Good For Her\" Cinematic Universe",
+   "kind": "",
+   "match": []
+  },
+  {
+   "n": 27,
+   "label": "Starring Cynthia Rothrock",
+   "kind": "actor",
+   "match": [
+    "Cynthia Rothrock"
+   ]
+  },
+  {
+   "n": 28,
+   "label": "From the list Post-Apocalypse: The Future Sucks",
+   "kind": "",
+   "match": []
+  },
+  {
+   "n": 29,
+   "label": "Directed by Walter Hill",
+   "kind": "director",
+   "match": [
+    "Walter Hill"
+   ]
+  },
+  {
+   "n": 30,
+   "label": "Released in 1987",
+   "kind": "decade",
+   "match": [
+    "1980s"
+   ]
+  },
+  {
+   "n": 31,
+   "label": "Shot by John Mathieson",
+   "kind": "cinematographer",
+   "match": [
+    "John Mathieson"
+   ]
+  },
+  {
+   "n": 32,
+   "label": "From the list Long, Weird List of Movies",
+   "kind": "",
+   "match": []
+  },
+  {
+   "n": 33,
+   "label": "From France",
+   "kind": "country",
+   "match": [
+    "FR"
+   ]
+  },
+  {
+   "n": 34,
+   "label": "Starring Robert Davi",
+   "kind": "actor",
+   "match": [
+    "Robert Davi"
+   ]
+  },
+  {
+   "n": 35,
+   "label": "Directed by Robert Rodriguez",
+   "kind": "director",
+   "match": [
+    "Robert Rodriguez"
+   ]
+  },
+  {
+   "n": 36,
+   "label": "Lowest-rated action film on your watchlist",
+   "kind": "",
+   "match": []
+  },
+  {
+   "n": 37,
+   "label": "Released in 1977",
+   "kind": "decade",
+   "match": [
+    "1970s"
+   ]
+  },
+  {
+   "n": 38,
+   "label": "From the list Black Directors/Global Cinema",
+   "kind": "",
+   "match": []
+  },
+  {
+   "n": 39,
+   "label": "Starring Franco Nero",
+   "kind": "actor",
+   "match": [
+    "Franco Nero"
+   ]
+  },
+  {
+   "n": 40,
+   "label": "Directed by Ringo Lam",
+   "kind": "director",
+   "match": [
+    "Ringo Lam",
+    "Ringo Lam Ling-Tung"
+   ]
+  },
+  {
+   "n": 41,
+   "label": "Animated action film",
+   "kind": "",
+   "match": []
+  },
+  {
+   "n": 42,
+   "label": "From the list The Crappy Guide to \"So Bad It's Good\" Flicks",
+   "kind": "",
+   "match": []
+  },
+  {
+   "n": 43,
+   "label": "Starring Angela Mao",
+   "kind": "actor",
+   "match": [
+    "Angela Mao",
+    "Angela Mao Ying"
+   ]
+  },
+  {
+   "n": 44,
+   "label": "Released in 1967",
+   "kind": "decade",
+   "match": [
+    "1960s"
+   ]
+  },
+  {
+   "n": 45,
+   "label": "Battle of the exes: James Cameron",
+   "kind": "director",
+   "match": [
+    "James Cameron"
+   ]
+  },
+  {
+   "n": 46,
+   "label": "Battle of the exes: Kathryn Bigelow",
+   "kind": "director",
+   "match": [
+    "Kathryn Bigelow"
+   ]
+  },
+  {
+   "n": 47,
+   "label": "From Turkey",
+   "kind": "country",
+   "match": [
+    "TR"
+   ]
+  },
+  {
+   "n": 48,
+   "label": "75th birthday: Liam Neeson",
+   "kind": "actor",
+   "match": [
+    "Liam Neeson"
+   ]
+  },
+  {
+   "n": 49,
+   "label": "From the list what is reality?",
+   "kind": "",
+   "match": []
+  },
+  {
+   "n": 50,
+   "label": "Directed by David Ayer",
+   "kind": "director",
+   "match": [
+    "David Ayer"
+   ]
+  },
+  {
+   "n": 51,
+   "label": "Released in 1957",
+   "kind": "decade",
+   "match": [
+    "1950s"
+   ]
+  },
+  {
+   "n": 52,
+   "label": "Community pick from the host's 52 favorites",
+   "kind": "",
+   "match": []
+  },
+  {
+   "n": 53,
+   "label": "Title starts with E",
+   "kind": "",
+   "match": []
+  },
+  {
+   "n": 54,
+   "label": "Title starts with X (or pass the grenade)",
+   "kind": "",
+   "match": []
+  },
+  {
+   "n": 55,
+   "label": "Title starts with P",
+   "kind": "",
+   "match": []
+  },
+  {
+   "n": 56,
+   "label": "Title starts with L",
+   "kind": "",
+   "match": []
+  },
+  {
+   "n": 57,
+   "label": "Title starts with O",
+   "kind": "",
+   "match": []
+  },
+  {
+   "n": 58,
+   "label": "Title starts with D",
+   "kind": "",
+   "match": []
+  },
+  {
+   "n": 59,
+   "label": "Title starts with E",
+   "kind": "",
+   "match": []
+  },
+  {
+   "n": 60,
+   "label": "Chuck Norris",
+   "kind": "actor",
+   "match": [
+    "Chuck Norris"
+   ]
+  },
+  {
+   "n": 61,
+   "label": "Clint Eastwood",
+   "kind": "actor",
+   "match": [
+    "Clint Eastwood"
+   ]
+  },
+  {
+   "n": 62,
+   "label": "Michael Caine",
+   "kind": "actor",
+   "match": [
+    "Michael Caine"
+   ]
+  },
+  {
+   "n": 63,
+   "label": "Robert Duvall",
+   "kind": "actor",
+   "match": [
+    "Robert Duvall"
+   ]
+  },
+  {
+   "n": 64,
+   "label": "Sam Neill",
+   "kind": "actor",
+   "match": [
+    "Sam Neill"
+   ]
+  },
+  {
+   "n": 65,
+   "label": "Patrick Stewart",
+   "kind": "actor",
+   "match": [
+    "Patrick Stewart"
+   ]
+  },
+  {
+   "n": 66,
+   "label": "Lance Henriksen",
+   "kind": "actor",
+   "match": [
+    "Lance Henriksen"
+   ]
+  },
+  {
+   "n": 67,
+   "label": "Al Leong",
+   "kind": "actor",
+   "match": [
+    "Al Leong"
+   ]
+  },
+  {
+   "n": 68,
+   "label": "James Lew",
+   "kind": "actor",
+   "match": [
+    "James Lew"
+   ]
+  },
+  {
+   "n": 69,
+   "label": "Donald Gibb",
+   "kind": "actor",
+   "match": [
+    "Donald Gibb"
+   ]
+  },
+  {
+   "n": 70,
+   "label": "Richard Harrison",
+   "kind": "actor",
+   "match": [
+    "Richard Harrison"
+   ]
+  },
+  {
+   "n": 71,
+   "label": "Bruce Leung",
+   "kind": "actor",
+   "match": [
+    "Bruce Leung",
+    "Bruce Leung Siu-Lung",
+    "Leung Siu-Lung"
+   ]
+  },
+  {
+   "n": 72,
+   "label": "Chen Kuan-tai",
+   "kind": "actor",
+   "match": [
+    "Chen Kuan-tai"
+   ]
+  },
+  {
+   "n": 73,
+   "label": "Yuen Cheung-yan",
+   "kind": "actor",
+   "match": [
+    "Yuen Cheung-yan"
+   ]
+  },
+  {
+   "n": 74,
+   "label": "Directed by Chuck Russell",
+   "kind": "director",
+   "match": [
+    "Chuck Russell"
+   ]
+  },
+  {
+   "n": 75,
+   "label": "Directed by John Irvin",
+   "kind": "director",
+   "match": [
+    "John Irvin"
+   ]
+  }
+ ]
+}
