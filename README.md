@@ -39,6 +39,7 @@ The `.github` folder is hidden on some computers. On a Mac, press Cmd+Shift+. (p
 
 ## How it counts
 
+- The official hashtag is **#actionx527**. #action52x27 is accepted too, in case someone types the challenge name. Add others to `also_accept` in `config.json`.
 - A film counts once per person in the rankings, even if they watch it twice.
 - The first film for a prompt keeps the square. A repeated number, or a film already used for another prompt, is flagged on that person's page.
 - "Hide prompt picks" leaves a film out only for the exact name its prompt asked for.

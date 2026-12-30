@@ -28,6 +28,12 @@ def plain(text):
 def has_tag(text, tag):
     return re.search(rf"(?<![\w]){re.escape(tag)}(?![\w])", text, re.I) is not None
 
+def same_tag(text, cfg):
+    """Turns the other accepted hashtags, such as #action52x27, into the official one."""
+    for other in cfg.get("also_accept", []):
+        text = re.sub(rf"(?<!\w)#{re.escape(other)}(?!\w)", "#" + cfg["tag"], text, flags=re.I)
+    return text
+
 def prompt_number(text, tag, top):
     """Finds the prompt number: '#actionx527 #14', '#actionx527 14' or '#14 #actionx527'."""
     t = re.escape(tag)
@@ -65,7 +71,7 @@ def merge(store, user, feed, cfg, top):
     import datetime as dt, zoneinfo
     texts = {}
     for e in feed:
-        text = e["text"]
+        text = same_tag(e["text"], cfg)
         day = e["watched"] or dt.datetime.fromtimestamp(e["published"], zoneinfo.ZoneInfo(cfg["timezone"])).date().isoformat()
         if not has_tag(text, cfg["tag"]) or not cfg["start"] <= day <= cfg["end"]:
             store.pop(e["id"], None)

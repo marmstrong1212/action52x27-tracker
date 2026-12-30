@@ -123,7 +123,7 @@
   },
   {
    "n": 14,
-   "label": "From the list The Anti-Letterboxd 250",
+   "label": "From the list The Anti-Letterboxd 500",
    "kind": "",
    "match": []
   },
@@ -362,10 +362,10 @@
   },
   {
    "n": 46,
-   "label": "Battle of the exes: Kathryn Bigelow",
-   "kind": "director",
+   "label": "Battle of the exes: Linda Hamilton",
+   "kind": "actor",
    "match": [
-    "Kathryn Bigelow"
+    "Linda Hamilton"
    ]
   },
   {
@@ -408,7 +408,7 @@
   },
   {
    "n": 52,
-   "label": "Community pick from the host's 52 favorites",
+   "label": "Community pick from The Community Picks",
    "kind": "",
    "match": []
   },
@@ -420,7 +420,7 @@
   },
   {
    "n": 54,
-   "label": "Title starts with X (or pass the grenade)",
+   "label": "Title starts with X",
    "kind": "",
    "match": []
   },

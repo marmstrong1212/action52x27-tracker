@@ -1,12 +1,13 @@
 {
   "title": "Action52X27",
   "tag": "actionx527",
+  "also_accept": ["action52x27"],
   "watchalong_tag": "watchalong",
   "start": "2027-01-01",
   "end": "2027-12-31",
   "timezone": "America/New_York",
-  "post_url": "",
-  "discord_url": "",
+  "post_url": "https://letterboxd.com/marmstrong1212/list/action52x27/",
+  "discord_url": "https://discord.gg/MfduAkzCKS",
   "actors_per_film": 10,
   "min_films_for_critics": 5,
   "min_films_for_deep_cuts": 5

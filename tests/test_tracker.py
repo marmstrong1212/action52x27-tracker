@@ -20,6 +20,10 @@ def test_feed_filtering():
        item(5, "x", kind="list"), item(6, "It&#039;s fun &#035;actionx527 &#035;66 #watchalong", rating=""))
     assert set(s) == {"1", "6"} and s["1"]["prompt"] == 45 and s["6"]["prompt"] == 66 and s["6"]["watchalong"] and s["6"]["rating"] is None
 
+def test_challenge_name_as_hashtag():
+    s = {}; t = go(s, item(1, "Wow #Action52X27 #14"), item(2, "#action52x27 #actionx527 #7"), item(3, "My Action52X27 list so far"), item(4, "#action52x26 #3"), item(5, "#actionx52 #3"))
+    assert {k: v["prompt"] for k, v in s.items()} == {"1": 14, "2": 7} and discord.clean(t["1"][0], CFG) == "Wow"
+
 def test_edit_and_scroll_off():
     s = {}; go(s, item(1, "#actionx527"), item(2, "#actionx527 #2")); assert s["1"]["prompt"] is None
     s["1"]["posted"] = True; go(s, item(1, "#actionx527 #45")); assert s["1"]["prompt"] == 45 and s["1"]["posted"] and "2" in s
