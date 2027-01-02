@@ -30,5 +30,39 @@
   "title": "Ebony, Ivory & Jade",
   "votes": 5,
   "year": "1976"
+ },
+ "movie/9433": {
+  "actors": [
+   "Anthony Hopkins",
+   "Alec Baldwin",
+   "Elle Macpherson",
+   "Harold Perrineau",
+   "L.Q. Jones",
+   "Kathleen Wilhoite",
+   "Mark Kiely",
+   "Eli Gabay",
+   "Larry Musser",
+   "Bart the Bear"
+  ],
+  "cinematographers": [
+   "Donald McAlpine"
+  ],
+  "countries": [
+   [
+    "US",
+    "United States"
+   ]
+  ],
+  "directors": [
+   "Lee Tamahori"
+  ],
+  "poster": "/zplJqfuUyqzW0D4jX3W1afl0d7b.jpg",
+  "runtime": 117,
+  "stunts": [
+   "Betty Thomas Quee"
+  ],
+  "title": "The Edge",
+  "votes": 1441,
+  "year": "1997"
  }
 }
